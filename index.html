@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priya Vishwakarma | Java Web Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+    <div class="logo">Priya.dev</div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact-buttons">Contact</a></li>
+    </ul>
+
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+</nav>
+<!-- HERO SECTION -->
+<div class="hero-text">
+    <h1>Java Backend Developer</h1>
+
+    <p>
+        I build scalable Java web applications using Spring Boot, MVC architecture,
+        and SQL-driven persistence. Experienced in REST API development,
+        server-side logic, and Apache Tomcat deployment.
+    </p>
+
+    <a href="#projects" class="btn">View My Work</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>Professional Summary</h2>
+    <p>
+        Java Developer with hands-on experience in designing, developing and deploying
+        web applications using Java, Advanced Java, Spring Boot, Servlets and JSP.
+        Strong understanding of MVC architecture, REST API development, CRUD operations,
+        SQL integration and Apache Tomcat deployment.
+        Experienced in debugging, performance optimisation and version control using GitHub.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+    <h2>Technical Skills</h2>
+
+    <div class="skills-grid">
+        <div class="card">Java</div>
+        <div class="card">Advanced Java</div>
+        <div class="card">J2EE</div>
+        <div class="card">Spring Boot</div>
+        <div class="card">Servlets</div>
+        <div class="card">JSP</div>
+        <div class="card">REST APIs</div>
+        <div class="card">MVC Architecture</div>
+        <div class="card">SQL / JDBC</div>
+        <div class="card">Apache Tomcat</div>
+        <div class="card">HTML5 / CSS3</div>
+        <div class="card">Bootstrap</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Git & GitHub</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Library Management System</h3>
+       <p>
+            Full-stack Java web application to manage book lifecycle and user operations.
+        </p>
+
+        <ul>
+            <li>MVC-based architecture using Servlets & JSP</li>
+            <li>CRUD operations with JDBC database integration</li>
+            <li>Book issue/return workflow implementation</li>
+            <li>AJAX-based dynamic updates without page reload</li>
+            <li>Input validation and session handling</li>
+            <li>Deployed on Apache Tomcat server</li>
+        </ul>
+
+        <span>Tech: Java, J2EE, Servlets, JSP, AJAX, SQL</span>
+        <a href="https://github.com/MASTERPRIYA/Library_Management_System" target="_blank">View Code</a>
+    </div>
+
+    <div class="project">
+        <h3>TechConnect – Technical Discussion Forum</h3>
+        <p>
+            Technical discussion platform allowing users to create and interact with posts.
+        </p>
+
+        <ul>
+            <li>Dynamic content rendering using Servlets & JSP</li>
+            <li>MVC structured backend design</li>
+            <li>Database persistence using JDBC</li>
+            <li>Responsive UI using Bootstrap</li>
+            <li>Session-based user interaction handling</li>
+        </ul>
+        <span>Tech: Java, Servlets, JSP, AJAX, Bootstrap</span>
+        <a href="https://github.com/MASTERPRIYA/Technical_Discussion_Forum" target="_blank">View Code</a>
+    </div>
+</section>
+
+<!-- Experience--------------------------- -->
+<section class="section">
+    <h2>Experience</h2>
+
+    <div class="project">
+        <h3>Java Developer Intern — 1 Year</h3>
+        <p>
+            Developed backend applications using Java, Advanced Java and Spring Boot.
+            Designed REST APIs and integrated SQL databases using JDBC.
+            Built web applications using Servlets & JSP following MVC architecture.
+            Performed testing, debugging and performance optimisation.
+            Deployed applications on Apache Tomcat and managed version control using GitHub.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Google SEO Specialist — 6 Months (MBGCard, Jabalpur)</h3>
+        <p>
+            Analysed web data, collaborated with teams and contributed to optimisation
+            strategies improving search visibility and performance.
+        </p>
+    </div>
+</section>
+
+<a href="Priya Vishwakarma Resume.pdf" class="btn" download>Download Resume</a>
+
+
+<section id="contact-buttons" class="section">
+    <div class="quick-contact">
+        <a href="tel:+918210197901" class="qc-btn call">Call</a>
+        <a href="mailto:priyavish22184@gmail.com" class="qc-btn mail">Email</a>
+        <a href="https://wa.me/918210197901" target="_blank" class="qc-btn whatsapp">WhatsApp</a>
+        <a href="https://www.linkedin.com/in/priya-vishwakarma-91949423b" target="_blank" class="qc-btn linkedin">LinkedIn</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Priya Vishwakarma | Java Developer | priyavish22184@gmail.com </p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+</script>
+</body>
+</html>
